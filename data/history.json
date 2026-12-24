@@ -1,48 +1,6 @@
 {
  "picks": [
   {
-   "id": "2026-10-25-safe-1570426",
-   "fixture": 1570426,
-   "tier": "safe",
-   "key": "DC:HD",
-   "pari": "Barcelona ou match nul",
-   "match": "Barcelona – Real Madrid",
-   "cote": 1.26,
-   "ia": 0.8,
-   "kickoff": "2026-10-25T20:00:00.000Z",
-   "day": "2026-10-25",
-   "status": "lost",
-   "score": "1-2"
-  },
-  {
-   "id": "2026-10-25-rich-1570426",
-   "fixture": 1570426,
-   "tier": "rich",
-   "key": "1X2:D",
-   "pari": "Match nul",
-   "match": "Barcelona – Real Madrid",
-   "cote": 5.55,
-   "ia": 0.22,
-   "kickoff": "2026-10-25T20:00:00.000Z",
-   "day": "2026-10-25",
-   "status": "lost",
-   "score": "1-2"
-  },
-  {
-   "id": "2026-10-25-var-1550166",
-   "fixture": 1550166,
-   "tier": "var",
-   "key": "CS:1-1",
-   "pari": "Score exact 1-1",
-   "match": "Udinese – AC Milan",
-   "cote": 6.65,
-   "ia": 0.09,
-   "kickoff": "2026-10-25T19:45:00.000Z",
-   "day": "2026-10-25",
-   "status": "lost",
-   "score": "0-2"
-  },
-  {
    "id": "2026-10-26-safe-1570431",
    "fixture": 1570431,
    "tier": "safe",
