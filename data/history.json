@@ -1,20 +1,6 @@
 {
  "picks": [
   {
-   "id": "2026-10-27-safe-1550174",
-   "fixture": 1550174,
-   "tier": "safe",
-   "key": "DC:AD",
-   "pari": "Lazio ou match nul",
-   "match": "Sassuolo – Lazio",
-   "cote": 1.34,
-   "ia": 0.76,
-   "kickoff": "2026-10-27T17:30:00.000Z",
-   "day": "2026-10-27",
-   "status": "won",
-   "score": "2-6"
-  },
-  {
    "id": "2026-10-27-safe-1550175",
    "fixture": 1550175,
    "tier": "safe",
@@ -43,20 +29,6 @@
    "score": "1-3"
   },
   {
-   "id": "2026-10-27-crazy-1550174",
-   "fixture": 1550174,
-   "tier": "crazy",
-   "key": "1X2:D",
-   "pari": "Match nul",
-   "match": "Sassuolo – Lazio",
-   "cote": 3.55,
-   "ia": 0.31,
-   "kickoff": "2026-10-27T17:30:00.000Z",
-   "day": "2026-10-27",
-   "status": "lost",
-   "score": "2-6"
-  },
-  {
    "id": "2026-10-27-rich-1550168",
    "fixture": 1550168,
    "tier": "rich",
@@ -69,20 +41,6 @@
    "day": "2026-10-27",
    "status": "lost",
    "score": "4-2"
-  },
-  {
-   "id": "2026-10-27-var-1550174",
-   "fixture": 1550174,
-   "tier": "var",
-   "key": "CS:1-1",
-   "pari": "Score exact 1-1",
-   "match": "Sassuolo – Lazio",
-   "cote": 6.5,
-   "ia": 0.09,
-   "kickoff": "2026-10-27T17:30:00.000Z",
-   "day": "2026-10-27",
-   "status": "lost",
-   "score": "2-6"
   },
   {
    "id": "2026-10-27-var-1550168",
