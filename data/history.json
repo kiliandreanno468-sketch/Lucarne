@@ -1,48 +1,6 @@
 {
  "picks": [
   {
-   "id": "2026-10-28-safe-1550173",
-   "fixture": 1550173,
-   "tier": "safe",
-   "key": "OU:O:1.5",
-   "pari": "Plus de 1,5 buts",
-   "match": "Parma – Udinese",
-   "cote": 1.39,
-   "ia": 0.76,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-0"
-  },
-  {
-   "id": "2026-10-28-safe-1550176",
-   "fixture": 1550176,
-   "tier": "safe",
-   "key": "OU:U:4.5",
-   "pari": "Moins de 4,5 buts",
-   "match": "Venezia – Inter",
-   "cote": 1.4,
-   "ia": 0.74,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "won",
-   "score": "0-2"
-  },
-  {
-   "id": "2026-10-28-safe-1550167",
-   "fixture": 1550167,
-   "tier": "safe",
-   "key": "DC:HD",
-   "pari": "AC Milan ou match nul",
-   "match": "AC Milan – Bologna",
-   "cote": 1.18,
-   "ia": 0.81,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "2-4"
-  },
-  {
    "id": "2026-10-28-safe-1550172",
    "fixture": 1550172,
    "tier": "safe",
@@ -55,20 +13,6 @@
    "day": "2026-10-28",
    "status": "won",
    "score": "1-4"
-  },
-  {
-   "id": "2026-10-28-crazy-1550173",
-   "fixture": 1550173,
-   "tier": "crazy",
-   "key": "OU:O:2.5",
-   "pari": "Plus de 2,5 buts",
-   "match": "Parma – Udinese",
-   "cote": 2.22,
-   "ia": 0.53,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-0"
   },
   {
    "id": "2026-10-28-crazy-1550172",
@@ -85,20 +29,6 @@
    "score": "1-4"
   },
   {
-   "id": "2026-10-28-crazy-1550176",
-   "fixture": 1550176,
-   "tier": "crazy",
-   "key": "OU:U:3.5",
-   "pari": "Moins de 3,5 buts",
-   "match": "Venezia – Inter",
-   "cote": 1.92,
-   "ia": 0.57,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "won",
-   "score": "0-2"
-  },
-  {
    "id": "2026-10-28-crazy-1550171",
    "fixture": 1550171,
    "tier": "crazy",
@@ -111,48 +41,6 @@
    "day": "2026-10-28",
    "status": "won",
    "score": "2-0"
-  },
-  {
-   "id": "2026-10-28-crazy-1550167",
-   "fixture": 1550167,
-   "tier": "crazy",
-   "key": "DC:AD",
-   "pari": "Bologna ou match nul",
-   "match": "AC Milan – Bologna",
-   "cote": 2.15,
-   "ia": 0.47,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "won",
-   "score": "2-4"
-  },
-  {
-   "id": "2026-10-28-rich-1550173",
-   "fixture": 1550173,
-   "tier": "rich",
-   "key": "OU:O:4.5",
-   "pari": "Plus de 4,5 buts",
-   "match": "Parma – Udinese",
-   "cote": 7.95,
-   "ia": 0.18,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-0"
-  },
-  {
-   "id": "2026-10-28-rich-1550176",
-   "fixture": 1550176,
-   "tier": "rich",
-   "key": "1X2:D",
-   "pari": "Match nul",
-   "match": "Venezia – Inter",
-   "cote": 5.65,
-   "ia": 0.25,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-2"
   },
   {
    "id": "2026-10-28-rich-1550171",
@@ -181,48 +69,6 @@
    "day": "2026-10-28",
    "status": "lost",
    "score": "1-4"
-  },
-  {
-   "id": "2026-10-28-var-1550167",
-   "fixture": 1550167,
-   "tier": "var",
-   "key": "CS:1-0",
-   "pari": "Score exact 1-0",
-   "match": "AC Milan – Bologna",
-   "cote": 7,
-   "ia": 0.09,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "2-4"
-  },
-  {
-   "id": "2026-10-28-var-1550176",
-   "fixture": 1550176,
-   "tier": "var",
-   "key": "CS:1-2",
-   "pari": "Score exact 1-2",
-   "match": "Venezia – Inter",
-   "cote": 8.2,
-   "ia": 0.074,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-2"
-  },
-  {
-   "id": "2026-10-28-var-1550173",
-   "fixture": 1550173,
-   "tier": "var",
-   "key": "CS:1-1",
-   "pari": "Score exact 1-1",
-   "match": "Parma – Udinese",
-   "cote": 5.63,
-   "ia": 0.085,
-   "kickoff": "2026-10-28T17:30:00.000Z",
-   "day": "2026-10-28",
-   "status": "lost",
-   "score": "0-0"
   },
   {
    "id": "2026-10-28-var-1550171",
