@@ -1,48 +1,6 @@
 {
  "picks": [
   {
-   "id": "2026-10-30-rich-1570442",
-   "fixture": 1570442,
-   "tier": "rich",
-   "key": "1X2:D",
-   "pari": "Match nul",
-   "match": "Villarreal – Espanyol",
-   "cote": 5.08,
-   "ia": 0.26,
-   "kickoff": "2026-10-30T20:00:00.000Z",
-   "day": "2026-10-30",
-   "status": "lost",
-   "score": "0-1"
-  },
-  {
-   "id": "2026-10-30-draw-1552802",
-   "fixture": 1552802,
-   "tier": "draw",
-   "key": "1X2:D",
-   "pari": "Match nul",
-   "match": "Lille – Lens",
-   "cote": 3.49,
-   "ia": 0.3,
-   "kickoff": "2026-10-30T20:05:00.000Z",
-   "day": "2026-10-30",
-   "status": "lost",
-   "score": "1-0"
-  },
-  {
-   "id": "2026-10-30-var-1552802",
-   "fixture": 1552802,
-   "tier": "var",
-   "key": "CS:1-1",
-   "pari": "Score exact 1-1",
-   "match": "Lille – Lens",
-   "cote": 6,
-   "ia": 0.091,
-   "kickoff": "2026-10-30T20:05:00.000Z",
-   "day": "2026-10-30",
-   "status": "lost",
-   "score": "1-0"
-  },
-  {
    "id": "2026-10-31-safe-1570435",
    "fixture": 1570435,
    "tier": "safe",
